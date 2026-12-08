@@ -24,6 +24,7 @@ import yuvan from "./images/team/yuvan.jpg"
 import levi from "./images/team/levi.jpg"
 import peter from "./images/team/peter.jpg"
 import steven from "./images/team/steven.jpg"
+import siva from "./images/team/siva.jpg"
 
 export const email: string = "ftcturbov8@gmail.com";
 
@@ -36,7 +37,7 @@ export const teamMembers: TeamMember[] = [
     {name: "Amber Mo", subTeam: "Team Captain", role: "Team Captain", image: amber},
     {name: "Rachel Dong", subTeam: "Team Captain", role: "Co-Captain", image: rachel},
     {name: "Vedant Yelluru", subTeam: "Hardware", role: "Hardware Lead", image: vedant},
-    {name: "Siva Sundar", subTeam: "Hardware", role: "Hardware Co-Lead", image: placeholderAvatar},
+    {name: "Siva Sundar", subTeam: "Hardware", role: "Hardware Co-Lead", image: siva},
     {name: "Meet Bhanushali", subTeam: "Hardware", role: "Hardware Member", image: meet},
     {name: "Kai-Hsun Tsai", subTeam: "Hardware", role: "Hardware Member", image: placeholderAvatar},
     {name: "Parv Surjan", subTeam: "Software", role: "Software Lead", image: parv},
